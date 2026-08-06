@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NexaCorp Portfolio - Explore our work across web, mobile, AI, and enterprise projects." />
+  <title>Portfolio - NexaCorp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <script>(function(){const t=localStorage.getItem('nexacorp-theme')||(window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-logo"><div class="logo-icon">N</div><div class="loader-bar"></div></div>
+  </div>
+
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="navbar-inner">
+        <a href="index.html" class="navbar-logo" aria-label="NexaCorp Home"><div class="logo-icon" aria-hidden="true">N</div>NexaCorp</a>
+        <ul class="navbar-nav" role="list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+          <li><a href="careers.html" class="nav-link">Careers</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="navbar-actions">
+          <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+          <a href="contact.html" class="btn btn-primary btn-sm">Get in Touch</a>
+          <button class="hamburger" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </nav>
+    <div class="mobile-menu" role="dialog" aria-label="Mobile navigation">
+      <ul class="mobile-nav" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+        <li><a href="careers.html" class="nav-link">Careers</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center">Get in Touch</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" aria-label="Page header">
+      <div class="container">
+        <div class="page-hero-content">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="sep" aria-hidden="true">/</span>
+            <span class="current">Portfolio</span>
+          </nav>
+          <h1>Our Work</h1>
+          <p>A showcase of impactful products and platforms we've designed, built, and launched for clients worldwide.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Case Studies</span>
+          <h2 id="portfolio-heading">Featured Projects</h2>
+          <p class="section-subtitle">Filter by category or browse all our work below.</p>
+        </div>
+
+        <!-- Filters -->
+        <div class="portfolio-filters" role="group" aria-label="Filter projects by category" data-aos="fade-up">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="web">Web Apps</button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+          <button class="filter-btn" data-filter="design">Design</button>
+          <button class="filter-btn" data-filter="ai">AI / ML</button>
+          <button class="filter-btn" data-filter="enterprise">Enterprise</button>
+        </div>
+
+        <!-- Portfolio Grid -->
+        <div class="portfolio-grid" id="portfolioGrid">
+
+          <article class="portfolio-item" data-category="web" data-aos="fade-up"
+            data-title="ShopNova E-Commerce" data-description="A full-featured e-commerce platform with real-time inventory management, AI-powered product recommendations, multi-vendor support, and a seamless one-click checkout experience. Processed $12M in transactions in year one." data-tech="React, Node.js, MongoDB, Redis, Stripe" data-link="#">
+            <div class="portfolio-thumb">
+              <div class="portfolio-placeholder" aria-hidden="true">🛒</div>
+              <div class="portfolio-overlay"><div class="portfolio-overlay-icon" aria-hidden="true">👁</div></div>
+            </div>
+            <div class="portfolio-info">
+              <h4>ShopNova E-Commerce Platform</h4>
+              <span>Web Development</span>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="mobile" data-aos="fade-up" data-aos-delay="100"
+            data-title="HealthTrack App" data-description="A comprehensive health and wellness mobile application featuring AI-powered health insights, wearable device integration, telemedicine booking, medication reminders, and a personal health dashboard. 500K+ downloads." data-tech="React Native, Python, TensorFlow, Firebase" data-link="#">
+            <div class="portfolio-thumb">
+              <div class="portfolio-placeholder" style="background:linear-gradient(135deg,#059669,#0891b2)" aria-hidden="true">🏥</div>
+              <div class="portfolio-overlay"><div class="portfolio-overlay-icon" aria-hidden="true">👁</div></div>
+            </div>
+            <div class="portfolio-info">
+              <h4>HealthTrack Mobile App</h4>
+              <span>Mobile Development</span>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="design" data-aos="fade-up" data-aos-delay="200"
+            data-title="FinDash Analytics" data-description="An advanced financial analytics dashboard with real-time market data feeds, customizable widget layouts, AI-generated financial summaries, and automated PDF reporting. Reduced analyst time by 60%." data-tech="Vue.js, D3.js, PostgreSQL, FastAPI" data-link="#">
+            <div class="portfolio-thumb">
+              <div class="portfolio-placeholder" style="background:linear-gradient(135deg,#7c3aed,#2563eb)" aria-hidden="true">📊</div>
+              <div class="portfolio-overlay"><div class="portfolio-overlay-icon" aria-hidden="true">👁</div></div>
+            </div>
+            <div class="portfolio-info">
+              <h4>FinDash Analytics Dashboard</h4>
+              <span>UI/UX Design</span>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="ai" data-aos="fade-up"
+            data-title="SentinelAI Security" data-description="A machine learning-powered cybersecurity platform that detects anomalies in network traffic, predicts threats before they occur, and auto-remediates vulnerabilities. Deployed at 3 Fortune 500 companies." data-tech="Python, PyTorch, Kafka, Elasticsearch" data-link="#">
+            <div class="portfolio-thumb">
+              <div class="portfolio-placeholder" style="background:linear-gradient(135deg,#ef4444,#f59e0b)" aria-hidden="true">🛡️</div>
+              <div class="portfolio-overlay"><div class="portfolio-overlay-icon" aria-hidden="true">👁</div></div>
+            </div>
+            <div class="portfolio-info">
+              <h4>SentinelAI Security Platform</h4>
+              <span>AI / Machine Learning</span>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="enterprise" data-aos="fade-up" data-aos-delay="100"
+            data-title="Nexus ERP System" data-description="A comprehensive enterprise resource planning system with modules for HR, finance, inventory, CRM, and project management. Migrated 15 legacy systems into one unified platform." data-tech="Angular, Java Spring Boot, Oracle DB" data-link="#">
+            <div class="portfolio-thumb">
+              <div class="portfolio-placeholder" style="background:linear-gradient(135deg,#0f172a,#1d4ed8)" aria-hidden="true">🏗️</div>
+              <div class="portfolio-overlay"><div class="portfolio-overlay-icon" aria-hidden="true">👁</div></div>
+            </div>
+            <div class="portfolio-info">
+              <h4>Nexus Enterprise ERP</h4>
+              <span>Enterprise</span>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="mobile" data-aos="fade-up" data-aos-delay="200"
+            data-title="DeliverX Logistics" data-description="Real-time logistics and delivery tracking app for drivers and customers. Features route optimization, proof-of-delivery, and live chat support. Cut delivery times by 35%." data-tech="Flutter, Go, PostgreSQL, Google Maps API" data-link="#">
+            <div class="portfolio-thumb">
+              <div class="portfolio-placeholder" style="background:linear-gradient(135deg,#f59e0b,#ef4444)" aria-hidden="true">🚚</div>
+              <div class="portfolio-overlay"><div class="portfolio-overlay-icon" aria-hidden="true">👁</div></div>
+            </div>
+            <div class="portfolio-info">
+              <h4>DeliverX Logistics App</h4>
+              <span>Mobile Development</span>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="web" data-aos="fade-up"
+            data-title="EduSphere LMS" data-description="A modern learning management system with video streaming, interactive quizzes, live sessions, certificate generation, and analytics for instructors. Hosts 2M+ learners." data-tech="Next.js, Django, AWS S3, WebRTC" data-link="#">
+            <div class="portfolio-thumb">
+              <div class="portfolio-placeholder" style="background:linear-gradient(135deg,#2563eb,#06b6d4)" aria-hidden="true">🎓</div>
+              <div class="portfolio-overlay"><div class="portfolio-overlay-icon" aria-hidden="true">👁</div></div>
+            </div>
+            <div class="portfolio-info">
+              <h4>EduSphere Learning Platform</h4>
+              <span>Web Development</span>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="ai" data-aos="fade-up" data-aos-delay="100"
+            data-title="VoiceBot CX" data-description="An AI-powered customer service bot that handles 80% of support queries automatically with natural language understanding, escalation routing, and CRM integration." data-tech="Python, LangChain, OpenAI API, Twilio" data-link="#">
+            <div class="portfolio-thumb">
+              <div class="portfolio-placeholder" style="background:linear-gradient(135deg,#7c3aed,#06b6d4)" aria-hidden="true">🤖</div>
+              <div class="portfolio-overlay"><div class="portfolio-overlay-icon" aria-hidden="true">👁</div></div>
+            </div>
+            <div class="portfolio-info">
+              <h4>VoiceBot Customer Experience</h4>
+              <span>AI / Machine Learning</span>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="design" data-aos="fade-up" data-aos-delay="200"
+            data-title="Aura Design System" data-description="A comprehensive design system with 200+ components, dark/light mode, full accessibility compliance, Figma libraries, and React + Vue implementations. Used by 12 product teams." data-tech="Figma, React, Storybook, Tailwind CSS" data-link="#">
+            <div class="portfolio-thumb">
+              <div class="portfolio-placeholder" style="background:linear-gradient(135deg,#f472b6,#7c3aed)" aria-hidden="true">🎨</div>
+              <div class="portfolio-overlay"><div class="portfolio-overlay-icon" aria-hidden="true">👁</div></div>
+            </div>
+            <div class="portfolio-info">
+              <h4>Aura Design System</h4>
+              <span>UI/UX Design</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" aria-labelledby="portfolio-cta-heading">
+      <div class="container">
+        <div class="cta-content" data-aos="fade-up">
+          <h2 id="portfolio-cta-heading">Have a Project in Mind?</h2>
+          <p>Let's build your next great product together.</p>
+          <a href="contact.html" class="btn btn-white btn-lg">Start a Conversation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-overlay portfolio-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h3 id="modal-project-title" class="modal-project-title">Project Title</h3>
+          <span class="badge badge-primary modal-project-category" style="margin-top:6px;display:inline-block;"></span>
+        </div>
+        <button class="modal-close portfolio-modal-close" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-project-image" style="margin-bottom:24px;border-radius:var(--radius-md);overflow:hidden;"></div>
+      <p class="modal-project-description" style="margin-bottom:20px;"></p>
+      <div style="padding:16px;background:var(--bg-secondary);border-radius:var(--radius-md);margin-bottom:24px;">
+        <span style="font-size:0.8rem;font-weight:600;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.05em;display:block;margin-bottom:6px;">Tech Stack</span>
+        <span class="modal-project-tech" style="font-size:0.9375rem;color:var(--primary);font-weight:500;"></span>
+      </div>
+      <a href="#" class="btn btn-primary modal-project-link" style="width:100%;justify-content:center;">View Live Project →</a>
+    </div>
+  </div>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="navbar-logo" style="color:#fff;"><div class="logo-icon" aria-hidden="true">N</div>NexaCorp</a>
+          <p>We craft innovative technology solutions that empower businesses to thrive in the digital age.</p>
+          <div class="footer-social" aria-label="Social media links">
+            <a href="#" aria-label="Twitter">𝕏</a><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="GitHub">⌨</a><a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Company</h4><nav class="footer-links"><a href="about.html">About Us</a><a href="careers.html">Careers</a><a href="portfolio.html">Portfolio</a><a href="contact.html">Contact</a></nav></div>
+        <div class="footer-col"><h4>Services</h4><nav class="footer-links"><a href="services.html">Software Dev</a><a href="services.html">UI/UX Design</a><a href="services.html">Cloud &amp; DevOps</a><a href="services.html">AI &amp; ML</a></nav></div>
+        <div class="footer-col"><h4>Get in Touch</h4><div class="footer-links"><span style="color:rgba(255,255,255,0.55)">📧 hello@nexacorp.io</span><span style="color:rgba(255,255,255,0.55)">📞 +1 (555) 234-5678</span><span style="color:rgba(255,255,255,0.55)">📍 San Francisco, CA</span></div></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 NexaCorp. All rights reserved.</p>
+        <nav class="footer-bottom-links" aria-label="Legal links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></nav>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="Scroll to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/darkmode.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/portfolio.js"></script>
+</body>
+</html>

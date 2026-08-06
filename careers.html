@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Join the NexaCorp team - explore open roles in engineering, design, product, and more." />
+  <title>Careers - NexaCorp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <script>(function(){const t=localStorage.getItem('nexacorp-theme')||(window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);})();</script>
+</head>
+<body>
+
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-logo"><div class="logo-icon">N</div><div class="loader-bar"></div></div>
+  </div>
+
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="navbar-inner">
+        <a href="index.html" class="navbar-logo" aria-label="NexaCorp Home"><div class="logo-icon" aria-hidden="true">N</div>NexaCorp</a>
+        <ul class="navbar-nav" role="list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+          <li><a href="careers.html" class="nav-link">Careers</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="navbar-actions">
+          <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+          <a href="contact.html" class="btn btn-primary btn-sm">Get in Touch</a>
+          <button class="hamburger" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </nav>
+    <div class="mobile-menu" role="dialog" aria-label="Mobile navigation">
+      <ul class="mobile-nav" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+        <li><a href="careers.html" class="nav-link">Careers</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center">Get in Touch</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" aria-label="Page header">
+      <div class="container">
+        <div class="page-hero-content">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="sep" aria-hidden="true">/</span>
+            <span class="current">Careers</span>
+          </nav>
+          <h1>Join Our Team</h1>
+          <p>We're building the future of technology. Come build it with us.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Work Here -->
+    <section class="section" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Life at NexaCorp</span>
+          <h2 id="why-heading">Why You'll Love Working Here</h2>
+          <p class="section-subtitle">We invest in our team's growth, wellbeing, and happiness.</p>
+        </div>
+        <div class="grid-4" style="margin-bottom:0;">
+          <div class="card text-center" data-aos="fade-up">
+            <div style="font-size:2.5rem;margin-bottom:16px;" aria-hidden="true">🌎</div>
+            <h4>Remote First</h4>
+            <p style="font-size:0.9rem;">Work from anywhere. We have team members in 20+ countries with flexible hours.</p>
+          </div>
+          <div class="card text-center" data-aos="fade-up" data-aos-delay="100">
+            <div style="font-size:2.5rem;margin-bottom:16px;" aria-hidden="true">📚</div>
+            <h4>Learning Budget</h4>
+            <p style="font-size:0.9rem;">$2,000/year for courses, conferences, books, and certifications.</p>
+          </div>
+          <div class="card text-center" data-aos="fade-up" data-aos-delay="200">
+            <div style="font-size:2.5rem;margin-bottom:16px;" aria-hidden="true">💰</div>
+            <h4>Competitive Pay</h4>
+            <p style="font-size:0.9rem;">Top-of-market salaries, equity, and performance bonuses for all roles.</p>
+          </div>
+          <div class="card text-center" data-aos="fade-up" data-aos-delay="300">
+            <div style="font-size:2.5rem;margin-bottom:16px;" aria-hidden="true">🏖️</div>
+            <h4>Unlimited PTO</h4>
+            <p style="font-size:0.9rem;">Unlimited paid time off with a minimum of 15 days strongly encouraged.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Job Listings -->
+    <section class="section" style="background:var(--bg-secondary);" aria-labelledby="jobs-heading">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Open Positions</span>
+          <h2 id="jobs-heading">We're Hiring</h2>
+          <p class="section-subtitle">
+            <span data-counter data-target="12" data-suffix=" open roles">12 open roles</span> across Engineering, Design, Product, and Marketing.
+          </p>
+        </div>
+
+        <!-- Engineering -->
+        <h3 style="margin-bottom:20px;font-size:1rem;font-weight:600;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em;" data-aos="fade-up">Engineering</h3>
+        <div class="job-listings" style="margin-bottom:48px;">
+          <article class="job-card" data-aos="fade-up">
+            <div class="job-info">
+              <h3>Senior Full-Stack Engineer</h3>
+              <div class="job-meta">
+                <span class="job-tag">📍 Remote</span>
+                <span class="job-tag">⏰ Full-time</span>
+                <span class="badge badge-primary">Engineering</span>
+                <span class="badge badge-success">Hiring</span>
+              </div>
+              <p class="job-description">We're looking for a Senior Full-Stack Engineer with strong experience in React and Node.js to join our product team. You'll architect features, mentor junior engineers, and collaborate closely with product and design.</p>
+            </div>
+            <button class="btn btn-primary apply-btn" aria-label="Apply for Senior Full-Stack Engineer">Apply Now</button>
+          </article>
+
+          <article class="job-card" data-aos="fade-up">
+            <div class="job-info">
+              <h3>Machine Learning Engineer</h3>
+              <div class="job-meta">
+                <span class="job-tag">📍 Remote / SF</span>
+                <span class="job-tag">⏰ Full-time</span>
+                <span class="badge badge-primary">Engineering</span>
+                <span class="badge badge-success">Hiring</span>
+              </div>
+              <p class="job-description">Join our AI team to build production ML systems. Experience with PyTorch, LLMs, and deploying models at scale required. You'll work on challenging real-world problems across healthcare, fintech, and enterprise.</p>
+            </div>
+            <button class="btn btn-primary apply-btn" aria-label="Apply for Machine Learning Engineer">Apply Now</button>
+          </article>
+
+          <article class="job-card" data-aos="fade-up">
+            <div class="job-info">
+              <h3>DevOps / Platform Engineer</h3>
+              <div class="job-meta">
+                <span class="job-tag">📍 Remote</span>
+                <span class="job-tag">⏰ Full-time</span>
+                <span class="badge badge-primary">Engineering</span>
+                <span class="badge badge-warning">New</span>
+              </div>
+              <p class="job-description">Help us build and maintain world-class infrastructure. Kubernetes, Terraform, and CI/CD expertise required. You'll be responsible for reliability, scalability, and developer experience across our platforms.</p>
+            </div>
+            <button class="btn btn-primary apply-btn" aria-label="Apply for DevOps Platform Engineer">Apply Now</button>
+          </article>
+
+          <article class="job-card" data-aos="fade-up">
+            <div class="job-info">
+              <h3>Mobile Engineer (React Native)</h3>
+              <div class="job-meta">
+                <span class="job-tag">📍 Remote</span>
+                <span class="job-tag">⏰ Full-time</span>
+                <span class="badge badge-primary">Engineering</span>
+                <span class="badge badge-success">Hiring</span>
+              </div>
+              <p class="job-description">Build high-quality cross-platform mobile experiences used by millions. You'll work on performance, animations, and native module integrations. Strong React Native and TypeScript skills required.</p>
+            </div>
+            <button class="btn btn-primary apply-btn" aria-label="Apply for Mobile Engineer React Native">Apply Now</button>
+          </article>
+        </div>
+
+        <!-- Design -->
+        <h3 style="margin-bottom:20px;font-size:1rem;font-weight:600;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em;" data-aos="fade-up">Design</h3>
+        <div class="job-listings" style="margin-bottom:48px;">
+          <article class="job-card" data-aos="fade-up">
+            <div class="job-info">
+              <h3>Senior Product Designer</h3>
+              <div class="job-meta">
+                <span class="job-tag">📍 Remote / NYC</span>
+                <span class="job-tag">⏰ Full-time</span>
+                <span class="badge badge-primary">Design</span>
+                <span class="badge badge-success">Hiring</span>
+              </div>
+              <p class="job-description">Lead design for complex B2B products. Own the full design process from discovery research to polished UI. You'll collaborate with engineering and product to ship user-centered experiences at scale.</p>
+            </div>
+            <button class="btn btn-primary apply-btn" aria-label="Apply for Senior Product Designer">Apply Now</button>
+          </article>
+
+          <article class="job-card" data-aos="fade-up">
+            <div class="job-info">
+              <h3>UX Researcher</h3>
+              <div class="job-meta">
+                <span class="job-tag">📍 Remote</span>
+                <span class="job-tag">⏰ Full-time</span>
+                <span class="badge badge-primary">Design</span>
+                <span class="badge badge-warning">New</span>
+              </div>
+              <p class="job-description">Drive user understanding across our product portfolio through qualitative and quantitative research. You'll design and run studies, synthesize findings, and champion user needs across teams.</p>
+            </div>
+            <button class="btn btn-primary apply-btn" aria-label="Apply for UX Researcher">Apply Now</button>
+          </article>
+        </div>
+
+        <!-- Product & Marketing -->
+        <h3 style="margin-bottom:20px;font-size:1rem;font-weight:600;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em;" data-aos="fade-up">Product &amp; Marketing</h3>
+        <div class="job-listings">
+          <article class="job-card" data-aos="fade-up">
+            <div class="job-info">
+              <h3>Product Manager</h3>
+              <div class="job-meta">
+                <span class="job-tag">📍 Remote / SF</span>
+                <span class="job-tag">⏰ Full-time</span>
+                <span class="badge badge-primary">Product</span>
+                <span class="badge badge-success">Hiring</span>
+              </div>
+              <p class="job-description">Define and drive product strategy for a portfolio of enterprise SaaS products. You'll work closely with customers, engineers, and designers to build products that solve real business problems.</p>
+            </div>
+            <button class="btn btn-primary apply-btn" aria-label="Apply for Product Manager">Apply Now</button>
+          </article>
+
+          <article class="job-card" data-aos="fade-up">
+            <div class="job-info">
+              <h3>Content &amp; SEO Strategist</h3>
+              <div class="job-meta">
+                <span class="job-tag">📍 Remote</span>
+                <span class="job-tag">⏰ Full-time</span>
+                <span class="badge badge-primary">Marketing</span>
+                <span class="badge badge-success">Hiring</span>
+              </div>
+              <p class="job-description">Build and execute content strategies that drive organic growth. Strong writing, SEO expertise, and data-driven decision making required. Experience in B2B tech is a plus.</p>
+            </div>
+            <button class="btn btn-primary apply-btn" aria-label="Apply for Content SEO Strategist">Apply Now</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" aria-labelledby="careers-cta-heading">
+      <div class="container">
+        <div class="cta-content" data-aos="fade-up">
+          <h2 id="careers-cta-heading">Don't See Your Role?</h2>
+          <p>We're always interested in exceptional talent. Send us your resume and let's talk.</p>
+          <a href="contact.html" class="btn btn-white btn-lg">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Application Modal -->
+  <div class="modal-overlay apply-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-job-title">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <p style="font-size:0.8rem;font-weight:600;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.05em;margin-bottom:4px;">Applying for</p>
+          <h3 id="modal-job-title" class="modal-job-title">Position</h3>
+        </div>
+        <button class="modal-close apply-modal-close" aria-label="Close application modal">✕</button>
+      </div>
+      <form id="applyForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="apply-first">First Name *</label>
+            <input class="form-control" type="text" id="apply-first" name="firstName" required placeholder="John" autocomplete="given-name" />
+            <span class="form-error">First name is required.</span>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="apply-last">Last Name *</label>
+            <input class="form-control" type="text" id="apply-last" name="lastName" required placeholder="Doe" autocomplete="family-name" />
+            <span class="form-error">Last name is required.</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="apply-email">Email Address *</label>
+          <input class="form-control" type="email" id="apply-email" name="email" required placeholder="john@example.com" autocomplete="email" />
+          <span class="form-error">Please enter a valid email.</span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="apply-linkedin">LinkedIn Profile</label>
+          <input class="form-control" type="url" id="apply-linkedin" name="linkedin" placeholder="https://linkedin.com/in/yourname" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="apply-portfolio">Portfolio / GitHub URL</label>
+          <input class="form-control" type="url" id="apply-portfolio" name="portfolio" placeholder="https://github.com/yourname" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="apply-cover">Cover Letter *</label>
+          <textarea class="form-control" id="apply-cover" name="coverLetter" required placeholder="Tell us why you'd be a great fit..." rows="4"></textarea>
+          <span class="form-error">Please include a short cover letter.</span>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px;">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="navbar-logo" style="color:#fff;"><div class="logo-icon" aria-hidden="true">N</div>NexaCorp</a>
+          <p>We craft innovative technology solutions that empower businesses to thrive in the digital age.</p>
+          <div class="footer-social" aria-label="Social media links">
+            <a href="#" aria-label="Twitter">𝕏</a><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="GitHub">⌨</a><a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Company</h4><nav class="footer-links"><a href="about.html">About Us</a><a href="careers.html">Careers</a><a href="portfolio.html">Portfolio</a><a href="contact.html">Contact</a></nav></div>
+        <div class="footer-col"><h4>Services</h4><nav class="footer-links"><a href="services.html">Software Dev</a><a href="services.html">UI/UX Design</a><a href="services.html">Cloud &amp; DevOps</a><a href="services.html">AI &amp; ML</a></nav></div>
+        <div class="footer-col"><h4>Get in Touch</h4><div class="footer-links"><span style="color:rgba(255,255,255,0.55)">📧 hello@nexacorp.io</span><span style="color:rgba(255,255,255,0.55)">📞 +1 (555) 234-5678</span><span style="color:rgba(255,255,255,0.55)">📍 San Francisco, CA</span></div></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 NexaCorp. All rights reserved.</p>
+        <nav class="footer-bottom-links" aria-label="Legal links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></nav>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="Scroll to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/darkmode.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/careers.js"></script>
+</body>
+</html>
